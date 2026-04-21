@@ -1,0 +1,199 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://ui/hud/hud.gd" id="1_wgw5l"]
+[ext_resource type="Theme" path="res://ui/theme/ui_theme.tres" id="2_j3pnv"]
+
+[node name="HUD" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme = ExtResource("2_j3pnv")
+script = ExtResource("1_wgw5l")
+
+[node name="RootMargin" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 28.0
+offset_top = 20.0
+offset_right = -28.0
+offset_bottom = -20.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Layout" type="Control" parent="RootMargin"]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="HeaderCenter" type="CenterContainer" parent="RootMargin/Layout"]
+layout_mode = 1
+anchors_preset = 3
+anchor_top = 0.16
+anchor_right = 0.0
+anchor_bottom = 0.84
+offset_left = 8.0
+offset_right = 332.0
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="HeaderCard" type="PanelContainer" parent="RootMargin/Layout/HeaderCenter"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+custom_minimum_size = Vector2(320, 0)
+mouse_filter = 2
+
+[node name="HeaderMargin" type="MarginContainer" parent="RootMargin/Layout/HeaderCenter/HeaderCard"]
+layout_mode = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 16
+mouse_filter = 2
+
+[node name="HeaderRow" type="VBoxContainer" parent="RootMargin/Layout/HeaderCenter/HeaderCard/HeaderMargin"]
+layout_mode = 2
+theme_override_constants/separation = 14
+mouse_filter = 2
+
+[node name="ScoreBlock" type="VBoxContainer" parent="RootMargin/Layout/HeaderCenter/HeaderCard/HeaderMargin/HeaderRow"]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_constants/separation = 2
+
+[node name="ScoreTitle" type="Label" parent="RootMargin/Layout/HeaderCenter/HeaderCard/HeaderMargin/HeaderRow/ScoreBlock"]
+layout_mode = 2
+text = "分数"
+horizontal_alignment = 1
+
+[node name="ScoreValue" type="Label" parent="RootMargin/Layout/HeaderCenter/HeaderCard/HeaderMargin/HeaderRow/ScoreBlock"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "0"
+horizontal_alignment = 1
+
+[node name="MovesBlock" type="VBoxContainer" parent="RootMargin/Layout/HeaderCenter/HeaderCard/HeaderMargin/HeaderRow"]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_constants/separation = 2
+
+[node name="MovesTitle" type="Label" parent="RootMargin/Layout/HeaderCenter/HeaderCard/HeaderMargin/HeaderRow/MovesBlock"]
+layout_mode = 2
+text = "步数"
+horizontal_alignment = 1
+
+[node name="MovesValue" type="Label" parent="RootMargin/Layout/HeaderCenter/HeaderCard/HeaderMargin/HeaderRow/MovesBlock"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "20"
+horizontal_alignment = 1
+
+[node name="TargetBlock" type="VBoxContainer" parent="RootMargin/Layout/HeaderCenter/HeaderCard/HeaderMargin/HeaderRow"]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_constants/separation = 2
+
+[node name="TargetTitle" type="Label" parent="RootMargin/Layout/HeaderCenter/HeaderCard/HeaderMargin/HeaderRow/TargetBlock"]
+layout_mode = 2
+text = "目标"
+horizontal_alignment = 1
+
+[node name="TargetValue" type="Label" parent="RootMargin/Layout/HeaderCenter/HeaderCard/HeaderMargin/HeaderRow/TargetBlock"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "等待目标更新"
+autowrap_mode = 3
+horizontal_alignment = 1
+
+[node name="Spacer" type="Control" parent="RootMargin/Layout"]
+layout_mode = 1
+mouse_filter = 2
+visible = false
+
+[node name="StatusCenter" type="CenterContainer" parent="RootMargin/Layout"]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 0.16
+anchor_right = 1.0
+anchor_bottom = 0.84
+offset_left = -332.0
+offset_right = -8.0
+grow_horizontal = 0
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="StatusCard" type="PanelContainer" parent="RootMargin/Layout/StatusCenter"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+custom_minimum_size = Vector2(320, 0)
+mouse_filter = 2
+
+[node name="StatusMargin" type="MarginContainer" parent="RootMargin/Layout/StatusCenter/StatusCard"]
+layout_mode = 2
+theme_override_constants/margin_left = 22
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 22
+theme_override_constants/margin_bottom = 16
+mouse_filter = 2
+
+[node name="StatusBody" type="VBoxContainer" parent="RootMargin/Layout/StatusCenter/StatusCard/StatusMargin"]
+layout_mode = 2
+theme_override_constants/separation = 10
+size_flags_vertical = 4
+mouse_filter = 2
+
+[node name="StateTitle" type="Label" parent="RootMargin/Layout/StatusCenter/StatusCard/StatusMargin/StatusBody"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "准备中"
+horizontal_alignment = 1
+
+[node name="StatusLabel" type="Label" parent="RootMargin/Layout/StatusCenter/StatusCard/StatusMargin/StatusBody"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "点击开始，进入本局挑战。"
+autowrap_mode = 3
+horizontal_alignment = 1
+
+[node name="ResultLabel" type="Label" parent="RootMargin/Layout/StatusCenter/StatusCard/StatusMargin/StatusBody"]
+unique_name_in_owner = true
+layout_mode = 2
+text = ""
+autowrap_mode = 3
+horizontal_alignment = 1
+visible = false
+
+[node name="FooterRow" type="HBoxContainer" parent="RootMargin/Layout"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -96.0
+offset_top = -86.0
+offset_right = 96.0
+offset_bottom = -26.0
+grow_horizontal = 2
+grow_vertical = 0
+alignment = 1
+theme_override_constants/separation = 16
+mouse_filter = 1
+
+[node name="StartButton" type="Button" parent="RootMargin/Layout/FooterRow"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "开始"
+
+[node name="RestartButton" type="Button" parent="RootMargin/Layout/FooterRow"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "重开"
+visible = false

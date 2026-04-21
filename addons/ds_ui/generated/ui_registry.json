@@ -1,0 +1,131 @@
+{
+	"uis": {
+		"debug/Debugger": {
+			"generated_at": "2026-03-24 10:56:51",
+			"layer": "middle",
+			"metadata_path": "res://src/game/ui/debug/debugger/Debugger.ui.json",
+			"mode": "normal",
+			"panel_script_path": "res://src/game/ui/debug/debugger/DebuggerPanel.gd",
+			"root_name": "Debugger",
+			"scene_path": "res://prefab/ui_gd/debug/Debugger.tscn",
+			"source_scene_path": "res://prefab/ui/debug/Debugger.tscn",
+			"ui_id": "debug/Debugger"
+		},
+		"debug/Log": {
+			"generated_at": "2026-03-24 10:56:54",
+			"layer": "middle",
+			"metadata_path": "res://src/game/ui/debug/log/Log.ui.json",
+			"mode": "normal",
+			"panel_script_path": "res://src/game/ui/debug/log/LogPanel.gd",
+			"root_name": "Log",
+			"scene_path": "res://prefab/ui_gd/debug/Log.tscn",
+			"source_scene_path": "res://prefab/ui/debug/Log.tscn",
+			"ui_id": "debug/Log"
+		},
+		"debug/Tools": {
+			"generated_at": "2026-03-24 10:56:59",
+			"layer": "middle",
+			"metadata_path": "res://src/game/ui/debug/tools/Tools.ui.json",
+			"mode": "normal",
+			"panel_script_path": "res://src/game/ui/debug/tools/ToolsPanel.gd",
+			"root_name": "Tools",
+			"scene_path": "res://prefab/ui_gd/debug/Tools.tscn",
+			"source_scene_path": "res://prefab/ui/debug/Tools.tscn",
+			"ui_id": "debug/Tools"
+		},
+		"game/BottomTips": {
+			"layer": "height",
+			"metadata_path": "res://src/game/ui/game/bottomTips/BottomTips.ui.json",
+			"mode": "singleton",
+			"panel_script_path": "res://src/game/ui/game/bottomTips/BottomTipsPanel.gd",
+			"scene_path": "res://prefab/ui_gd/game/BottomTips.tscn",
+			"ui_id": "game/BottomTips"
+		},
+		"game/Encyclopedia": {
+			"layer": "height",
+			"mode": "singleton",
+			"panel_script_path": "res://src/game/ui/game/encyclopedia/EncyclopediaPanel.gd",
+			"scene_path": "res://prefab/ui_gd/game/Encyclopedia.tscn",
+			"ui_id": "game/Encyclopedia"
+		},
+		"game/Loading": {
+			"layer": "middle",
+			"metadata_path": "res://src/game/ui/game/loading/Loading.ui.json",
+			"mode": "singleton",
+			"panel_script_path": "res://src/game/ui/game/loading/LoadingPanel.gd",
+			"scene_path": "res://prefab/ui_gd/game/Loading.tscn",
+			"ui_id": "game/Loading"
+		},
+		"game/Main": {
+			"layer": "middle",
+			"mode": "singleton",
+			"panel_script_path": "res://src/game/ui/game/main/MainPanel.gd",
+			"scene_path": "res://prefab/ui_gd/game/Main.tscn",
+			"ui_id": "game/Main"
+		},
+		"game/PartPackUI": {
+			"layer": "height",
+			"mode": "singleton",
+			"panel_script_path": "res://src/game/ui/game/partPackUI/PartPackUIPanel.gd",
+			"scene_path": "res://prefab/ui_gd/game/PartPackUI.tscn",
+			"ui_id": "game/PartPackUI"
+		},
+		"game/PartTips": {
+			"layer": "height",
+			"mode": "singleton",
+			"panel_script_path": "res://src/game/ui/game/partTips/PartTipsPanel.gd",
+			"scene_path": "res://prefab/ui_gd/game/PartTips.tscn",
+			"ui_id": "game/PartTips"
+		},
+		"game/PauseMenu": {
+			"layer": "height",
+			"mode": "singleton",
+			"panel_script_path": "res://src/game/ui/game/pauseMenu/PauseMenuPanel.gd",
+			"scene_path": "res://prefab/ui_gd/game/PauseMenu.tscn",
+			"ui_id": "game/PauseMenu"
+		},
+		"game/RoomMap": {
+			"layer": "height",
+			"mode": "singleton",
+			"panel_script_path": "res://src/game/ui/game/roomMap/RoomMapPanel.gd",
+			"scene_path": "res://prefab/ui_gd/game/RoomMap.tscn",
+			"ui_id": "game/RoomMap"
+		},
+		"game/RoomUI": {
+			"layer": "height",
+			"mode": "singleton",
+			"panel_script_path": "res://src/game/ui/game/roomUI/RoomUIPanel.gd",
+			"scene_path": "res://prefab/ui_gd/game/RoomUI.tscn",
+			"ui_id": "game/RoomUI"
+		},
+		"game/Setting": {
+			"layer": "height",
+			"mode": "singleton",
+			"panel_script_path": "res://src/game/ui/game/setting/SettingPanel.gd",
+			"scene_path": "res://prefab/ui_gd/game/Setting.tscn",
+			"ui_id": "game/Setting"
+		},
+		"game/Settlement": {
+			"layer": "height",
+			"mode": "singleton",
+			"panel_script_path": "res://src/game/ui/game/settlement/SettlementPanel.gd",
+			"scene_path": "res://prefab/ui_gd/game/Settlement.tscn",
+			"ui_id": "game/Settlement"
+		},
+		"game/Victory": {
+			"layer": "height",
+			"mode": "singleton",
+			"panel_script_path": "res://src/game/ui/game/victory/VictoryPanel.gd",
+			"scene_path": "res://prefab/ui_gd/game/Victory.tscn",
+			"ui_id": "game/Victory"
+		},
+		"game/WeaponRoulette": {
+			"layer": "height",
+			"mode": "singleton",
+			"panel_script_path": "res://src/game/ui/game/weaponRoulette/WeaponRoulettePanel.gd",
+			"scene_path": "res://prefab/ui_gd/game/WeaponRoulette.tscn",
+			"ui_id": "game/WeaponRoulette"
+		}
+	},
+	"version": 1.0
+}

@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://c28xgqjcdv7w1"]
+
+[ext_resource type="Script" uid="uid://di1k15mlbmlty" path="res://scripts/main/main.gd" id="1_vhi6a"]
+[ext_resource type="PackedScene" path="res://ui/hud/hud.tscn" id="2_eut1a"]
+
+[node name="Main" type="Node2D" unique_id=217739130]
+script = ExtResource("1_vhi6a")
+
+[node name="WorldCamera" type="Camera2D" parent="." unique_id=172272801]
+unique_name_in_owner = true
+position_smoothing_enabled = true
+position_smoothing_speed = 8.0
+
+[node name="BoardRoot" type="Node2D" parent="." unique_id=1144124110]
+unique_name_in_owner = true
+
+[node name="EffectsRoot" type="Node2D" parent="." unique_id=897909028]
+unique_name_in_owner = true
+
+[node name="HudLayer" type="CanvasLayer" parent="." unique_id=479263107]
+
+[node name="HudRoot" type="Control" parent="HudLayer" unique_id=727808023]
+unique_name_in_owner = true
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="HUD" parent="HudLayer/HudRoot" unique_id=373347724 instance=ExtResource("2_eut1a")]
+layout_mode = 1
