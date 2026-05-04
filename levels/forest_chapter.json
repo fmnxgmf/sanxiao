@@ -1,0 +1,309 @@
+{
+  "chapter": 1,
+  "title": "树枝乐园",
+  "theme": "forest",
+  "levels": [
+    {
+      "level_number": 1,
+      "background": "res://png/new_png/9nid2w9ni.png",
+      "moves": 24,
+      "goals": { "pieces": [2, 0], "amount": 5 },
+      "boosters": { "shuffle": 2, "swap": 1, "hammer": 1, "bomb": 0, "wand": 0 },
+      "obstacles": [
+        { "x": 2, "y": 3, "type": "vine" },
+        { "x": 5, "y": 4, "type": "vine" }
+      ]
+    },
+    {
+      "level_number": 2,
+      "background": "res://png/new_png/9nid2w9ni.png",
+      "moves": 23,
+      "goals": { "pieces": [1, 3], "amount": 6 },
+      "boosters": { "shuffle": 2, "swap": 1, "hammer": 1, "bomb": 0, "wand": 0 },
+      "obstacles": [
+        { "x": 1, "y": 2, "type": "vine" },
+        { "x": 6, "y": 5, "type": "crate" }
+      ]
+    },
+    {
+      "level_number": 3,
+      "background": "res://png/new_png/9nid2w9ni.png",
+      "moves": 22,
+      "goals": { "pieces": [2, 0], "amount": 8 },
+      "boosters": { "shuffle": 3, "swap": 1, "hammer": 2, "bomb": 1, "wand": 1 },
+      "obstacles": [
+        { "x": 1, "y": 2, "type": "vine" },
+        { "x": 6, "y": 2, "type": "crate" },
+        { "x": 2, "y": 5, "type": "crate" },
+        { "x": 5, "y": 5, "type": "vine" }
+      ]
+    },
+    {
+      "level_number": 4,
+      "background": "res://png/new_png/9nid2w9ni.png",
+      "moves": 22,
+      "goals": { "pieces": [4, 2], "amount": 8 },
+      "boosters": { "shuffle": 2, "swap": 1, "hammer": 2, "bomb": 1, "wand": 0 },
+      "obstacles": [
+        { "x": 0, "y": 3, "type": "crate" },
+        { "x": 3, "y": 3, "type": "vine" },
+        { "x": 4, "y": 4, "type": "vine" },
+        { "x": 7, "y": 4, "type": "crate" }
+      ]
+    },
+    {
+      "level_number": 5,
+      "background": "res://png/new_png/9nid2w9ni.png",
+      "moves": 21,
+      "goals": { "pieces": [0, 1], "amount": 9 },
+      "boosters": { "shuffle": 2, "swap": 1, "hammer": 2, "bomb": 1, "wand": 1 },
+      "obstacles": [
+        { "x": 1, "y": 1, "type": "vine" },
+        { "x": 6, "y": 1, "type": "vine" },
+        { "x": 1, "y": 6, "type": "crate" },
+        { "x": 6, "y": 6, "type": "crate" }
+      ]
+    },
+    {
+      "level_number": 6,
+      "background": "res://png/new_png/9nid2w9ni.png",
+      "moves": 21,
+      "goals": { "pieces": [3, 5], "amount": 9 },
+      "boosters": { "shuffle": 2, "swap": 1, "hammer": 2, "bomb": 1, "wand": 1 },
+      "obstacles": [
+        { "x": 2, "y": 2, "type": "crate" },
+        { "x": 5, "y": 2, "type": "crate" },
+        { "x": 2, "y": 5, "type": "vine" },
+        { "x": 5, "y": 5, "type": "vine" },
+        { "x": 3, "y": 4, "type": "crate" }
+      ]
+    },
+    {
+      "level_number": 7,
+      "background": "res://png/new_png/9nid2w9ni.png",
+      "moves": 20,
+      "goals": { "pieces": [1, 4], "amount": 10 },
+      "boosters": { "shuffle": 2, "swap": 1, "hammer": 2, "bomb": 1, "wand": 1 },
+      "obstacles": [
+        { "x": 0, "y": 2, "type": "vine" },
+        { "x": 7, "y": 2, "type": "vine" },
+        { "x": 3, "y": 3, "type": "crate" },
+        { "x": 4, "y": 3, "type": "crate" },
+        { "x": 3, "y": 5, "type": "vine" }
+      ]
+    },
+    {
+      "level_number": 8,
+      "background": "res://png/new_png/9nid2w9ni.png",
+      "moves": 20,
+      "goals": { "pieces": [2, 5], "amount": 10 },
+      "boosters": { "shuffle": 2, "swap": 1, "hammer": 2, "bomb": 1, "wand": 1 },
+      "obstacles": [
+        { "x": 1, "y": 3, "type": "crate" },
+        { "x": 2, "y": 3, "type": "vine" },
+        { "x": 5, "y": 4, "type": "vine" },
+        { "x": 6, "y": 4, "type": "crate" },
+        { "x": 4, "y": 6, "type": "crate" }
+      ]
+    },
+    {
+      "level_number": 9,
+      "background": "res://png/new_png/9nid2w9ni.png",
+      "moves": 19,
+      "goals": { "pieces": [0, 3], "amount": 11 },
+      "boosters": { "shuffle": 2, "swap": 1, "hammer": 2, "bomb": 1, "wand": 1 },
+      "obstacles": [
+        { "x": 1, "y": 2, "type": "vine" },
+        { "x": 2, "y": 2, "type": "crate" },
+        { "x": 5, "y": 5, "type": "crate" },
+        { "x": 6, "y": 5, "type": "vine" },
+        { "x": 3, "y": 6, "type": "vine" },
+        { "x": 4, "y": 1, "type": "crate" }
+      ]
+    },
+    {
+      "level_number": 10,
+      "background": "res://png/new_png/9nid2w9ni.png",
+      "moves": 19,
+      "goals": { "pieces": [4, 1], "amount": 11 },
+      "boosters": { "shuffle": 2, "swap": 1, "hammer": 2, "bomb": 1, "wand": 1 },
+      "obstacles": [
+        { "x": 0, "y": 3, "type": "crate" },
+        { "x": 1, "y": 3, "type": "vine" },
+        { "x": 6, "y": 4, "type": "vine" },
+        { "x": 7, "y": 4, "type": "crate" },
+        { "x": 3, "y": 3, "type": "crate" },
+        { "x": 4, "y": 4, "type": "vine" }
+      ]
+    },
+    {
+      "level_number": 11,
+      "background": "res://png/new_png/9nid2w9ni.png",
+      "moves": 18,
+      "goals": { "pieces": [5, 2], "amount": 12 },
+      "boosters": { "shuffle": 2, "swap": 1, "hammer": 2, "bomb": 1, "wand": 1 },
+      "obstacles": [
+        { "x": 2, "y": 1, "type": "vine" },
+        { "x": 5, "y": 1, "type": "vine" },
+        { "x": 2, "y": 6, "type": "crate" },
+        { "x": 5, "y": 6, "type": "crate" },
+        { "x": 3, "y": 3, "type": "vine" },
+        { "x": 4, "y": 4, "type": "crate" }
+      ]
+    },
+    {
+      "level_number": 12,
+      "background": "res://png/new_png/9nid2w9ni.png",
+      "moves": 18,
+      "goals": { "pieces": [3, 0], "amount": 12 },
+      "boosters": { "shuffle": 2, "swap": 1, "hammer": 2, "bomb": 1, "wand": 1 },
+      "obstacles": [
+        { "x": 0, "y": 2, "type": "crate" },
+        { "x": 7, "y": 2, "type": "crate" },
+        { "x": 1, "y": 5, "type": "vine" },
+        { "x": 6, "y": 5, "type": "vine" },
+        { "x": 3, "y": 2, "type": "crate" },
+        { "x": 4, "y": 5, "type": "vine" },
+        { "x": 3, "y": 5, "type": "crate" }
+      ]
+    },
+    {
+      "level_number": 13,
+      "background": "res://png/new_png/9nid2w9ni.png",
+      "moves": 17,
+      "goals": { "pieces": [1, 5], "amount": 13 },
+      "boosters": { "shuffle": 2, "swap": 1, "hammer": 2, "bomb": 1, "wand": 1 },
+      "obstacles": [
+        { "x": 1, "y": 1, "type": "crate" },
+        { "x": 6, "y": 1, "type": "crate" },
+        { "x": 1, "y": 6, "type": "vine" },
+        { "x": 6, "y": 6, "type": "vine" },
+        { "x": 2, "y": 3, "type": "crate" },
+        { "x": 5, "y": 4, "type": "vine" },
+        { "x": 4, "y": 3, "type": "crate" }
+      ]
+    },
+    {
+      "level_number": 14,
+      "background": "res://png/new_png/9nid2w9ni.png",
+      "moves": 17,
+      "goals": { "pieces": [2, 4], "amount": 13 },
+      "boosters": { "shuffle": 2, "swap": 1, "hammer": 2, "bomb": 1, "wand": 1 },
+      "obstacles": [
+        { "x": 0, "y": 4, "type": "vine" },
+        { "x": 7, "y": 3, "type": "crate" },
+        { "x": 2, "y": 2, "type": "vine" },
+        { "x": 5, "y": 5, "type": "crate" },
+        { "x": 3, "y": 4, "type": "crate" },
+        { "x": 4, "y": 3, "type": "vine" },
+        { "x": 6, "y": 6, "type": "crate" }
+      ]
+    },
+    {
+      "level_number": 15,
+      "background": "res://png/new_png/9nid2w9ni.png",
+      "moves": 16,
+      "goals": { "pieces": [0, 5], "amount": 14 },
+      "boosters": { "shuffle": 2, "swap": 1, "hammer": 2, "bomb": 1, "wand": 1 },
+      "obstacles": [
+        { "x": 1, "y": 2, "type": "crate" },
+        { "x": 2, "y": 2, "type": "vine" },
+        { "x": 5, "y": 2, "type": "vine" },
+        { "x": 6, "y": 2, "type": "crate" },
+        { "x": 1, "y": 5, "type": "vine" },
+        { "x": 2, "y": 5, "type": "crate" },
+        { "x": 5, "y": 5, "type": "crate" },
+        { "x": 6, "y": 5, "type": "vine" }
+      ]
+    },
+    {
+      "level_number": 16,
+      "background": "res://png/new_png/9nid2w9ni.png",
+      "moves": 16,
+      "goals": { "pieces": [3, 1], "amount": 14 },
+      "boosters": { "shuffle": 2, "swap": 1, "hammer": 2, "bomb": 1, "wand": 1 },
+      "obstacles": [
+        { "x": 0, "y": 2, "type": "vine" },
+        { "x": 7, "y": 2, "type": "vine" },
+        { "x": 0, "y": 5, "type": "crate" },
+        { "x": 7, "y": 5, "type": "crate" },
+        { "x": 3, "y": 2, "type": "crate" },
+        { "x": 4, "y": 2, "type": "vine" },
+        { "x": 3, "y": 5, "type": "vine" },
+        { "x": 4, "y": 5, "type": "crate" }
+      ]
+    },
+    {
+      "level_number": 17,
+      "background": "res://png/new_png/9nid2w9ni.png",
+      "moves": 15,
+      "goals": { "pieces": [4, 0], "amount": 15 },
+      "boosters": { "shuffle": 2, "swap": 1, "hammer": 2, "bomb": 1, "wand": 1 },
+      "obstacles": [
+        { "x": 1, "y": 1, "type": "vine" },
+        { "x": 3, "y": 1, "type": "crate" },
+        { "x": 5, "y": 1, "type": "vine" },
+        { "x": 2, "y": 3, "type": "crate" },
+        { "x": 5, "y": 4, "type": "crate" },
+        { "x": 1, "y": 6, "type": "crate" },
+        { "x": 4, "y": 6, "type": "vine" },
+        { "x": 6, "y": 6, "type": "crate" }
+      ]
+    },
+    {
+      "level_number": 18,
+      "background": "res://png/new_png/9nid2w9ni.png",
+      "moves": 15,
+      "goals": { "pieces": [5, 3], "amount": 15 },
+      "boosters": { "shuffle": 2, "swap": 1, "hammer": 2, "bomb": 1, "wand": 1 },
+      "obstacles": [
+        { "x": 0, "y": 1, "type": "crate" },
+        { "x": 7, "y": 1, "type": "crate" },
+        { "x": 1, "y": 3, "type": "vine" },
+        { "x": 6, "y": 3, "type": "vine" },
+        { "x": 2, "y": 5, "type": "crate" },
+        { "x": 5, "y": 5, "type": "crate" },
+        { "x": 3, "y": 6, "type": "vine" },
+        { "x": 4, "y": 6, "type": "vine" },
+        { "x": 3, "y": 2, "type": "crate" }
+      ]
+    },
+    {
+      "level_number": 19,
+      "background": "res://png/new_png/9nid2w9ni.png",
+      "moves": 14,
+      "goals": { "pieces": [1, 2], "amount": 16 },
+      "boosters": { "shuffle": 2, "swap": 1, "hammer": 2, "bomb": 1, "wand": 1 },
+      "obstacles": [
+        { "x": 1, "y": 2, "type": "vine" },
+        { "x": 2, "y": 2, "type": "crate" },
+        { "x": 5, "y": 2, "type": "crate" },
+        { "x": 6, "y": 2, "type": "vine" },
+        { "x": 1, "y": 5, "type": "crate" },
+        { "x": 2, "y": 5, "type": "vine" },
+        { "x": 5, "y": 5, "type": "vine" },
+        { "x": 6, "y": 5, "type": "crate" },
+        { "x": 3, "y": 3, "type": "vine" }
+      ]
+    },
+    {
+      "level_number": 20,
+      "background": "res://png/new_png/9nid2w9ni.png",
+      "moves": 14,
+      "goals": { "pieces": [0, 4], "amount": 16 },
+      "boosters": { "shuffle": 3, "swap": 1, "hammer": 2, "bomb": 1, "wand": 1 },
+      "obstacles": [
+        { "x": 0, "y": 2, "type": "crate" },
+        { "x": 1, "y": 2, "type": "vine" },
+        { "x": 3, "y": 2, "type": "crate" },
+        { "x": 4, "y": 2, "type": "vine" },
+        { "x": 6, "y": 2, "type": "crate" },
+        { "x": 7, "y": 2, "type": "vine" },
+        { "x": 1, "y": 5, "type": "crate" },
+        { "x": 3, "y": 5, "type": "vine" },
+        { "x": 4, "y": 5, "type": "crate" },
+        { "x": 6, "y": 5, "type": "vine" }
+      ]
+    }
+  ]
+}

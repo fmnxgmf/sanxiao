@@ -1,0 +1,23 @@
+{
+  "level_number": 3,
+  "theme": "forest",
+  "background": "res://png/new_png/9nid2w9ni.png",
+  "moves": 22,
+  "goals": {
+    "pieces": [2, 0],
+    "amount": 8
+  },
+  "boosters": {
+    "shuffle": 3,
+    "swap": 1,
+    "hammer": 2,
+    "bomb": 1,
+    "wand": 1
+  },
+  "obstacles": [
+    { "x": 1, "y": 2, "type": "vine" },
+    { "x": 6, "y": 2, "type": "crate" },
+    { "x": 2, "y": 5, "type": "crate" },
+    { "x": 5, "y": 5, "type": "vine" }
+  ]
+}
